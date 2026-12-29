@@ -1,0 +1,9 @@
+{
+  "name": "planora",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "test": "npm test --prefix backend && npm test --prefix frontend",
+    "deploy:web": "node scripts/deploy-web.mjs"
+  }
+}
