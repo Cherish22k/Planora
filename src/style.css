@@ -1,0 +1,13 @@
+:root {
+  --primary: #C9184A;
+  --secondary: #FF4D6D;
+  --background: #FFF0F3;
+  --accent: #FFB3C1;
+  --text: #590D22;
+  --card: #FFFFFF;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--background); color: var(--text); font: 16px/1.5 'Nunito Sans', system-ui, sans-serif; }
+h1 { font-family: Fraunces, Georgia, serif; }
+.card { background: var(--card); border-radius: 18px; padding: 24px; margin: 40px auto; max-width: 420px; display: flex; flex-direction: column; gap: 12px; }
+.primary { background: var(--primary); color: #fff; border: 0; border-radius: 999px; padding: 10px 20px; font: inherit; font-weight: 800; cursor: pointer; }
